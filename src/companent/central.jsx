@@ -10,7 +10,9 @@ function central() {
 
         <div className="services-grid">
           <div className="service-card">
-            <div className="card-icon-placeholder">[Icon: Receive]</div>
+            <div className="card-icon-placeholder">
+              <img src="/img1.svg" alt="" />
+            </div>
             <h3>Receive</h3>
             <p>
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
@@ -22,7 +24,9 @@ function central() {
           </div>
 
           <div className="service-card">
-            <div className="card-icon-placeholder">[Icon: Send]</div>
+            <div className="card-icon-placeholder">
+              <img src="/img2.svg" alt="" />
+            </div>
             <h3>Send</h3>
             <p>
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
@@ -34,7 +38,9 @@ function central() {
           </div>
 
           <div className="service-card">
-            <div className="card-icon-placeholder">[Icon: Buy]</div>
+            <div className="card-icon-placeholder">
+              <img src="/img3.svg" alt="" />
+            </div>
             <h3>Buy</h3>
             <p>
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
@@ -46,7 +52,9 @@ function central() {
           </div>
 
           <div className="service-card">
-            <div className="card-icon-placeholder">[Icon: Receive]</div>
+            <div className="card-icon-placeholder">
+              <img src="/img1.svg" alt="" />
+            </div>
             <h3>Receive</h3>
             <p>
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
@@ -58,7 +66,9 @@ function central() {
           </div>
 
           <div className="service-card">
-            <div className="card-icon-placeholder">[Icon: Send]</div>
+            <div className="card-icon-placeholder">
+              <img src="/img2.svg" alt="" />
+            </div>
             <h3>Send</h3>
             <p>
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
@@ -70,7 +80,9 @@ function central() {
           </div>
 
           <div className="service-card">
-            <div className="card-icon-placeholder">[Icon: Buy]</div>
+            <div className="card-icon-placeholder">
+              <img src="/img3.svg" alt="" />
+            </div>
             <h3>Buy</h3>
             <p>
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
@@ -87,17 +99,23 @@ function central() {
         <h3 className="section-subtitle">How it works</h3>
         <div className="steps-grid">
           <div className="step-item">
-            <div className="step-icon">[User Icon]</div>
+            <div className="step-icon">
+              <img src="1.svg" alt="" />
+            </div>
             <h4>Create an account</h4>
             <p>Lorem ipsum dolor sit amet, consectetur.</p>
           </div>
           <div className="step-item">
-            <div className="step-icon">[Shield Icon]</div>
+            <div className="step-icon">
+              <img src="2.svg" alt="" />
+            </div>
             <h4>Get authorization</h4>
             <p>Lorem ipsum dolor sit amet, consectetur.</p>
           </div>
           <div className="step-item">
-            <div className="step-icon">[Smile Icon]</div>
+            <div className="step-icon">
+              <img src="3.svg" alt="" />
+            </div>
             <h4>Enjoy the app</h4>
             <p>Lorem ipsum dolor sit amet, consectetur.</p>
           </div>
@@ -107,7 +125,9 @@ function central() {
       <section className="testimonial-section">
         <div className="testimonial-content">
           <div className="client-image-box">
-            <div className="image-placeholder"></div>
+            <div className="image-placeholder">
+              <img src="/odam.svg" alt="" />
+            </div>
           </div>
           <div className="quote-box">
             <h3 className="section-subtitle-left">What our client say</h3>
